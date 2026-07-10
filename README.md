@@ -1,6 +1,6 @@
 <h1 align="center">Välkommen! 🌊</h1>
 
-<h3 align="left">Studerar <a href="https://www.campusnykoping.se/yrkeshogskola/systemutvecklare/">.NET systemutveckling på Campus Nyköping </a> från Göteborg.</h3>
+<h3 align="left">Nyexaminerad .NET systemutvecklare från Göteborg.</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/august-h%C3%B6gbom/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bfil9IKlHRoOmrh0QBRhyrA%3D%3D)
 [![E--post](https://img.shields.io/badge/E--post-D14836?style=for-the-badge&logo=mail.ru&logoColor=white)](mailto:august.hogbom@gmail.com)
