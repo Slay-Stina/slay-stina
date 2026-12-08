@@ -15,7 +15,7 @@
 ### 🎯 Min Aktuella Fokus
 | Område | Teknik/Koncept |
 | :--- | :--- |
-| **Språk/Ramverk** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logoColor=white) |
+| **Språk/Ramverk** | [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#) [![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#) [![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff)](#) |
 | **Testning** | ![TDD](https://img.shields.io/badge/TDD-3D900A?style=flat&logo=tdd&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-141a12?style=flat&logo=xunit&logoColor=white) |
 | **Automation** | [![CI/CD](https://img.shields.io/badge/CI%2FCD-0078D4?style=flat&logo=azuredevops&logoColor=white)](https://www.geeksforgeeks.org/devops/what-is-ci-cd/) [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)](https://docs.github.com/en/actions) |
 
